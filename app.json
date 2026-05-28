@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Workit",
+    "slug": "WorkOutApp",
+    "version": "1.0.3",
+    "orientation": "portrait",
+    "icon": "./assets/WorkIt.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/WorkIt.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff",
+      "jsEngine": "hermes"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/WorkIt.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "enableProguardInReleaseBuilds": true,
+      "minifyEnabled": true,
+      "package": "com.zeyaddm.WorkOutApp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/WorkIt.png",
+          "color": "#00ffb4"
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ],
+    "owner": "zeyaddm",
+    "extra": {
+      "eas": {
+        "projectId": "a36d5773-a71c-4a82-a2c4-41644d1a794f"
+      }
+    }
+  }
+}
